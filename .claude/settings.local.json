@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find C:UserskouaxWebstormProjectsokra-portfolio -maxdepth 2 -type f \\\\\\(-name *.ts -o -name *.tsx -o -name *.json -o -name *.css \\\\\\) ! -path */node_modules/* ! -path */.next/* ! -path */.git/*)",
+      "Bash(head -50 C:UserskouaxWebstormProjectsokra-portfolionode_modulesnextdistdocs/*.md)",
+      "Bash(xargs grep:*)",
+      "Bash(rtk npm:*)",
+      "Bash(npm install:*)",
+      "Bash(npx shadcn@latest init -y --defaults)"
+    ]
+  }
+}
